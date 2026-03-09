@@ -1,0 +1,939 @@
+				STANDBY	PWSTANDBY<CR>	<-
+		Return PW Status		?	PW?<CR>	
+MAIN	POWER	MAIN-ZONE ON/OFF change	ZM	ON	ZMON<CR>	<-
+ZONE				OFF	ZMOFF<CR>	<-
+		Return ZM Status		?	ZM?<CR>	
+	Volume	MASTER VOLUME UP/DOWN , direct change to **dB	MV	UP	MVUP<CR>	MV80<CR>
+				DOWN	MVDOWN<CR>	MV80<CR>
+	Direct Volume	"**:00 to 98 by ASCII , 80=80(0dB), 00=0(---dB)(MIN)
+Refer to ""Volume_CMD""sheet"		**	MV80<CR>	<-
+		Return MV Status		?	MV?<CR>	
+	Channel Volume	CHANNEL VOLUME UP/DOWN , direct change to **dB	CV	FL UP	CVFL UP<CR>	CVFL 50<CR>
+	FL	---FRONT Lch		FL DOWN	CVFL DOWN<CR>	CVFL 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		FL **	CVFL 50<CR>	<-
+	Channel Volume			FR UP	CVFR UP<CR>	CVFR 50<CR>
+	FR	---FRONT Rch		FR DOWN	CVFR DOWN<CR>	CVFR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		FR **	CVFR 50<CR>	<-
+	Channel Volume			C UP	CVC UP<CR>	CVC 50<CR>
+	C	---CENTERch 		C DOWN	CVC DOWN<CR>	CVC 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		C **	CVC 50<CR>	<-
+	SW ON/OFF	SUBWOFER ON/OFF		SW ON	CVSW ON<CR>	<-
+				SW OFF	CVSW OFF<CR>	<-
+	Channel Volume			SW UP	CVSW UP<CR>	CVSW 50<CR>
+	SW	---SUBWOOFER ch   		SW DOWN	CVSW DOWN<CR>	CVSW 50<CR>
+		**:00,38 to 62 by ASCII , 50=0dB<span style="font-family: Arial;font-size: 14px;">,00=OFF</span>		SW **	CVSW 50<CR>	<-
+	Channel Volume			SW2 UP	CVSW2 UP<CR>	CVSW2 50<CR>
+	SW 2	--SUBWOOFER 2 ch		SW2 DOWN	CVSW2 DOWN<CR>	CVSW2 50<CR>
+		**:00,38 to 62 by ASCII , 50=0dB<span style="font-family: Arial;font-size: 14px;">,00=OFF</span>		SW2 **	CVSW2 50<CR>	<-
+	Channel Volume			SW3 UP	CVSW3 UP<CR>	<-
+	SW 3	---SUBWOOFER 3ch		SW3 DOWN	CVSW3 DOWN<CR>	CVSW3 50<CR>
+		**:00,38 to 62 by ASCII , 50=0dB		SW3 **	CVSW3 50<CR>	CVSW3 50<CR>
+	Channel Volume			SW4 UP	CVSW4 UP<CR>	<-
+	SW 4	---SUBWOOFER 4ch		SW4 DOWN	CVSW4 DOWN<CR>	CVSW4 50<CR>
+		**:00,38 to 62 by ASCII , 50=0dB		SW4 **	CVSW4 50<CR>	CVSW4 50<CR>
+	Channel Volume			SL UP	CVSL UP<CR>	CVSL 50<CR>
+	SL	---SURROUND Lch		SL DOWN	CVSL DOWN<CR>	CVSL 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		SL **	CVSL 50<CR>	<-
+	Channel Volume			SR UP	CVSR UP<CR>	CVSR 50<CR>
+	SR	---SURROUND Rch		SR DOWN	CVSR DOWN<CR>	CVSR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		SR **	CVSR 50<CR>	<-
+	Channel Volume	---SURROUND BACK Lch (SBch 2SP)		SBL UP	CVSBL UP<CR>	CVSBL 50<CR>
+	SBL			SBL DOWN	CVSBL DOWN<CR>	CVSBL 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		SBL **	CVSBL 50<CR>	<-
+	Channel Volume	---SURROUND BACK Rch (SBch 2SP)		SBR UP	CVSBR UP<CR>	CVSBR 50<CR>
+	SBR			SBR DOWN	CVSBR DOWN<CR>	CVSBR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		SBR **	CVSBR 50<CR>	<-
+	Channel Volume	---SURROUND BACK ch      (SBch 1SP)		SB UP	CVSB UP<CR>	CVSB 50<CR>
+	SB			SB DOWN	CVSB DOWN<CR>	CVSB 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		SB **	CVSB 50<CR>	<-
+	Channel Volume	---FRONT HEIGHT Lch  		FHL UP	CVFHL UP<CR>	CVFHL 50<CR>
+	FHL			FHL DOWN	CVFHL DOWN<CR>	CVFHL 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		FHL **	CVFHL 50<CR>	<-
+	Channel Volume	---FRONT HEIGHT Rch  		FHR UP	CVFHR UP<CR>	CVFHR 50<CR>
+	FHR			FHR DOWN	CVFHR DOWN<CR>	CVFHR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		FHR **	CVFHR 50<CR>	<-
+	Channel Volume	---FRONT WIDE Lch		FWL UP	CVFWL UP<CR>	CVFWL 50<CR>
+	FWL			FWL DOWN	CVFWL DOWN<CR>	CVFWL 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		FWL **	CVFWL 50<CR>	<-
+	Channel Volume	---FRONT WIDE Rch		FWR UP	CVFWR UP<CR>	CVFWR 50<CR>
+	FWR			FWR DOWN	CVFWR DOWN<CR>	CVFWR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		FWR **	CVFWR 50<CR>	<-
+	Channel Volume	---TOP FRONT Lch		TFL UP	CVTFL UP<CR>	CVTFL 50<CR>
+	TFL			TFL DOWN	CVTFL DOWN<CR>	CVTFL 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		TFL **	CVTFL 50<CR>	<-
+	Channel Volume	---TOP FRONT Rch		TFR UP	CVTFR UP<CR>	CVTFR 50<CR>
+	TFR			TFR DOWN	CVTFR DOWN<CR>	CVTFR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		TFR **	CVTFR 50<CR>	<-
+	Channel Volume	---TOP MIDDLE Lch		TML UP	CVTML UP<CR>	CVTML 50<CR>
+	TML			TML DOWN	CVTML DOWN<CR>	CVTML 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		TML **	CVTML 50<CR>	<-
+	Channel Volume	---TOP MIDDLE Rch		TMR UP	CVTMR UP<CR>	CVTMR 50<CR>
+	TMR			TMR DOWN	CVTMR DOWN<CR>	CVTMR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		TMR **	CVTMR 50<CR>	<-
+	Channel Volume	---TOP REAR Lch		TRL UP	CVTRL UP<CR>	CVTRL 50<CR>
+	TRL			TRL DOWN	CVTRL DOWN<CR>	CVTRL 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		TRL **	CVTRL 50<CR>	<-
+	Channel Volume	---TOP REAR Rch		TRR UP	CVTRR UP<CR>	CVTRR 50<CR>
+	TRR			TRR DOWN	CVTRR DOWN<CR>	CVTRR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		TRR **	CVTRR 50<CR>	<-
+	Channel Volume	---REAR HEIGHT Lch		RHL UP	CVRHL UP<CR>	CVRHL 50<CR>
+	RHL			RHL DOWN	CVRHL DOWN<CR>	CVRHL 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		RHL **	CVRHL 50<CR>	<-
+	Channel Volume	---REAR HEIGHT Rch		RHR UP	CVRHR UP<CR>	CVRHR 50<CR>
+	RHR			RHR DOWN	CVRHR DOWN<CR>	CVRHR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		RHR **	CVRHR 50<CR>	<-
+	Channel Volume	---FRONT DOLBY Lch		FDL UP	CVFDL UP<CR>	CVFDL 50<CR>
+	FDL			FDL DOWN	CVFDL DOWN<CR>	CVFDL 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		FDL **	CVFDL 50<CR>	<-
+	Channel Volume	---FRONT DOLBY Rch		FDR UP	CVFDR UP<CR>	CVFDR 50<CR>
+	FDR			FDR DOWN	CVFDR DOWN<CR>	CVFDR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		FDR **	CVFDR 50<CR>	<-
+	Channel Volume	---SURROUND DOLBY Lch		SDL UP	CVSDL UP<CR>	CVSDL 50<CR>
+	SDL			SDL DOWN	CVSDL DOWN<CR>	CVSDL 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		SDL **	CVSDL 50<CR>	<-
+	Channel Volume	---SURROUND DOLBY Rch		SDR UP	CVSDR UP<CR>	CVSDR 50<CR>
+	SDR			SDR DOWN	CVSDR DOWN<CR>	CVSDR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		SDR **	CVSDR 50<CR>	<-
+	Channel Volume	---BACK DOLBY Lch		BDL UP	CVBDL UP<CR>	CVBDL 50<CR>
+	BDL			BDL DOWN	CVBDL DOWN<CR>	CVBDL 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		BDL **	CVBDL 50<CR>	<-
+	Channel Volume	---BACK DOLBY Rch		BDR UP	CVBDR UP<CR>	CVBDR 50<CR>
+	BDR			BDR DOWN	CVBDR DOWN<CR>	CVBDR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		BDR **	CVBDR 50<CR>	<-
+	Channel Volume	---SURROUND HEIGHT Lch		SHL UP	CVSHL UP<CR>	CVSHL 50<CR>
+	SHL			SHL DOWN	CVSHL DOWN<CR>	CVSHL 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		SHL **	CVSHL **<CR>	<-
+	Channel Volume	---SURROUND  HEIGHT Rch		SHR UP	CVSHR UP<CR>	CVSHR 50<CR>
+	SHR			SHR DOWN	CVSHR DOWN<CR>	CVSHR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		SHR **	CVSHR **<CR>	<-
+	Channel Volume	--TOP SURROUND		TS UP	CVTS UP<CR>	CVTS 50
+	TS			TS DOWN	CVTS DOWN<CR>	CVTS 50
+		**:38 to 62 by ASCII , 50=0dB		TS **	CVTS **<CR>	<-
+	Channel Volume	---CENTER  HEIGHT		CH UP	CVCH UP<CR>	CVCH 50<CR>
+	CH			CH DOWN	CVCH DOWN<CR>	CVCH 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		CH **	CVCH**<CR>	<-
+	Ch. Vol Reset	Reset all channel level to the factory defaults		ZRL	CVZRL<CR>	"CVFL 50<CR>
+:
+:
+CVEND<CR>"
+		Return CV Status		?	"CV?<CR>
+
+"	"<span style=""font-family: ＭＳ ゴシック;font-size: 14px;"">※</span><span style=""font-family: Arial;font-size: 14px;"">Only the speaker which there is on the speaker configuration replies
+(e.g.</span><span style=""font-family: ＭＳ ゴシック;font-size: 14px;"">）
+</span><span style=""font-family: Arial;font-size: 14px;"">CVFL 62<CR>
+:
+CVEND<CR></span><span style=""font-weight: bold;font-family: ＭＳ ゴシック;font-size: 14px;"">　</span><span style=""font-family: Arial;font-size: 14px;"">
+
+(e.g. Stereo Receiver</span><span style=""font-family: Meiryo;font-size: 14px;"">）</span><span style=""font-family: Arial;font-size: 14px;"">
+CVSW ON<CR>
+CVSW 50<CR>
+CVEND<CR></span>"
+	Tactile Transducer	Tactile Transducer Setup		TTR ON	CVTTR ON<CR>	<-
+				TTR OFF	CVTTR OFF<CR>	<-
+				TTR UP	CVTTR UP<CR>	CVTTR 50<CR>
+				TTR DOWN	CVTTR DOWN<CR>	CVTTR 50<CR>
+				TTR **	CVTTR 50<CR>	<-
+				TTR ?	CVTTR ?<CR>	"CVTTR ?<CR>
+CVTTR ON<CR>
+CVTTR 50<CR>
+"
+	Balance	Adjusts the level balance	BL	***	BLR12<CR>	<-
+		***:L12 - L01, 0, R1 - R12		LEFT	BLLEFT<CR>	BLL01<CR>
+				RIGHT	BLRIGHT<CR>	BLR01<CR>
+				?	BL?<CR>	<-
+	Mute	Mute (MUON)/Unmute (MUOFF)	MU	ON	MUON<CR>	<-
+				OFF	MUOFF<CR>	<-
+		Return MU Status		?	MU?<CR>	
+	Input	Select INPUT source	SI	PHONO	SIPHONO<CR>	<-
+				CD	SICD<CR>	<-
+				DVD	SIDVD<CR>	<-
+		---Blu-ray		BD	SIBD<CR>	<-
+		---TV AUDIO		TV	SITV<CR>	<-
+		---CBL/SAT		SAT/CBL	SISAT/CBL<CR>	<-
+		---MEDIA PLAYER		MPLAY	SIMPLAY<CR>	<-
+				GAME	SIGAME<CR>	SIGAME1<CR>
+				GAME1	SIGAME1<CR>	<-
+				GAME2	SIGAME2<CR>	<-
+				TUNER	SITUNER<CR>	<-
+		(North America model Only)		HDRADIO	SIHDRADIO<CR>	<-
+				8K	SI8K<CR>	<-
+		AUX		AUX1	SIAUX1<CR>	<-
+				AUX2	SIAUX2<CR>	<-
+		(when Additional Source is set to On)		AUX3	SIAUX3<CR>	<-
+		(when Additional Source is set to On)		AUX4	SIAUX4<CR>	<-
+		(when Additional Source is set to On)		AUX5	SIAUX5<CR>	<-
+		(when Additional Source is set to On)		AUX6	SIAUX6<CR>	<-
+		(when Additional Source is set to On)		AUX7	SIAUX7<CR>	<-
+		 HEOS Music is selected		NET	SINET<CR>	<-
+		---Bluetooth		BT	SIBT<CR>	<-
+		Return SI Status		?	SI?<CR>	
+	Quick Select	QUICK SELECT 1-5 MODE SELECT	MS	QUICK1	MSQUICK1<CR>	<-
+				QUICK2	MSQUICK2<CR>	<-
+				QUICK3	MSQUICK3<CR>	<-
+				QUICK4	MSQUICK4<CR>	<-
+				QUICK5	MSQUICK5<CR>	<-
+				-	-	MSQUICK0<CR>
+		QUICK SELECT 1-5 MODE MEMORY		QUICK1 MEMORY<span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span>	MSQUICK1 MEMORY<CR>	<-
+				QUICK2 MEMORY	MSQUICK2 MEMORY<CR>	<-
+				QUICK3 MEMORY	MSQUICK3 MEMORY<CR>	<-
+				QUCIK4 MEMORY	MSQUICK4 MEMORY<CR>	<-
+				QUICK5 MEMORY	MSQUICK5 MEMORY<CR>	<-
+		Return MSQUICK Status		QUICK ?	MSQUICK ?<CR>	
+	Audio Input	set AUTO mode	SD	AUTO	SDAUTO<CR>	<-
+	mode	 (Priority:HDMI>>DIGITAL>>ANALOG)				
+		set force HDMI INPUT mode		HDMI	SDHDMI<CR>	<-
+		set force DIGITAL INPUT mode		DIGITAL	SDDIGITAL<CR>	<-
+		 (Optical,Coaxial)				
+		set force ANALOG INPUT mode		ANALOG	SDANALOG<CR>	<-
+		---Set 7.1CH IN mode		7.1IN	SD7.1IN<CR>	<-
+		---When no input		NO	SDNO<CR>	<-
+		Return SD Status		?	SD?<CR>	
+						SDARC<CR>
+						SDEARC<CR>
+						SDNO<CR>
+	Video Select	VIDEO SELECT mode set to ON, and select source	SV	LAST	SVLAST<CR>	-
+				DVD	SVDVD<CR>	<-
+				BD	SVBD<CR>	<-
+				TV	SVTV<CR>	<-
+		CBL/SAT		SAT/CBL	SVSAT/CBL<CR>	<-
+		MEDIA PLAYER		MPLAY	SVMPLAY<CR>	<-
+				GAME	SVGAME<CR>	SVGAME1<CR>
+				GAME1	SVGAME1<CR>	
+				GAME2	SVGAME2<CR>	
+				8K	SV8K<CR>	<-
+		AUX		AUX1	SVAUX1<CR>	<-
+				AUX2	SVAUX2<CR>	<-
+		(when Additional Source is set to On)		AUX3	SVAUX3<CR>	<-
+		(when Additional Source is set to On)		AUX4	SVAUX4<CR>	<-
+		(when Additional Source is set to On)		AUX5	SVAUX5<CR>	<-
+		(when Additional Source is set to On)		AUX6	SVAUX6<CR>	<-
+		(when Additional Source is set to On)		AUX7	SVAUX7<CR>	<-
+				CD	SVCD<CR>	<-
+				ON	SVON<CR>	<-
+				OFF	SVOFF<CR>	<-
+		Return SV Status		?	SV?<CR>	"SVDVD<CR>
+SVON<CR>"
+	Auto Standby	MAIN ZONE Auto Standby setting	STBY	15M	STBY15M<CR>	<-
+				30M	STBY30M<CR>	<-
+				60M	STBY60M<CR>	<-
+				OFF	STBYOFF<CR>	<-
+		Return STBY Status		?	STBY?<CR>	
+	ECO	MAIN ZONE ECO mode setting	ECO	ON	ECOON<CR>	<-
+				AUTO	ECOAUTO<CR>	<-
+				OFF	ECOOFF<CR>	<-
+		Return ECO Status		?	ECO?<CR>	
+	Sleep	MAIN ZONE SLEEP<span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span><span style="font-family: Arial;font-size: 14px;">TIMER setting</span>	SLP	OFF	SLPOFF<CR>	<-
+		***:001 to 120 by ASCII , 010=10min		***	SLP120<CR>	SLP120<CR>
+		Return SLP Status		?	SLP?<CR>	
+	Surround mode	Select SURROUND mode	MS	MOVIE	MSMOVIE<CR>	
+				MUSIC	MSMUSIC<CR>	
+				GAME	MSGAME<CR>	
+				DIRECT	MSDIRECT<CR>	
+						MSDIRECT<CR>
+						MSDSD DIRECT<CR>
+				PURE DIRECT	MSPURE DIRECT<CR>	
+						MSPURE DIRECT<CR>
+						MSDSD PURE DIRECT<CR>
+				STEREO	MSSTEREO<CR>	MSSTEREO<CR>
+				AUTO	MSAUTO<CR>	<-
+				STANDARD	MSSTANDARD<CR>	<-
+				DOLBY DIGITAL	MSDOLBY DIGITAL<CR>	
+						MSDOLBY PRO LOGIC<CR>
+						MSDOLBY PLII MV<CR>
+						MSDOLBY PLII MS<CR>
+						MSDOLBY PLII GM<CR>
+						MSDOLBY PL2X C<CR>
+						MSDOLBY PL2X M<CR>
+						MSDOLBY PL2X G<CR>
+						MSDOLBY PL2Z H<CR>
+						MSDOLBY ATMOS<CR>
+						MSDOLBY AUDIO-DSUR<CR>
+						MSDOLBY AUDIO-DD<CR>
+						MSDOLBY D EX<CR>
+						MSDOLBY D+PL2X C<CR>
+						MSDOLBY D+PL2X M<CR>
+						MSDOLBY D+PL2Z H<CR>
+						MSDOLBY AUDIO-DD+DSUR<CR>
+						MSDOLBY D+NEO:X C<CR>
+						MSDOLBY D+NEO:X M<CR>
+						MSDOLBY D+NEO:X G<CR>
+						MSDOLBY AUDIO-DD+NEURAL:X<CR>
+						MSDOLBY AUDIO-DD+<CR>
+						MSDOLBY D+ +EX<CR>
+						MSDOLBY D+ +PL2X C<CR>
+						MSDOLBY D+ +PL2X M<CR>
+						MSDOLBY D+ +PL2Z H<CR>
+						MSDOLBY AUDIO-DD+ +DSUR<CR>
+						MSDOLBY AUDIO-DD+ +NEURAL:X<CR>
+						MSDOLBY D+ +NEO:X C<CR>
+						MSDOLBY D+ +NEO:X M<CR>
+						MSDOLBY D+ +NEO:X G<CR>
+						MSDOLBY AUDIO-DD+ +NERUAL:X<CR>
+						MSDOLBY AUDIO-TRUEHD<CR>
+						MSDOLBY HD+EX<CR>
+						MSDOLBY HD+PL2X C<CR>
+						MSDOLBY HD+PL2X M<CR>
+						MSDOLBY HD+PL2Z H<CR>
+						MSDOLBY AUDIO-TRUEHD+DSUR<CR>
+						MSDOLBY HD+NEO:X C<CR>
+						MSDOLBY HD+NEO:X M<CR>
+						MSDOLBY HD+NEO:X G<CR>
+						MSDOLBY AUDIO-TRUEHD+NEURAL:X<CR>
+						MSMULTI CH IN<CR>
+						MSM CH IN+DOLBY EX<CR>
+						MSM CH IN+PL2X C<CR>
+						MSM CH IN+PL2X M<CR>
+						MSM CH IN+PL2Z H<CR>
+						MSM CH IN+DSUR<CR>
+						MSMULTI CH IN 7.1<CR>
+						MSM CH IN+NEO:X C<CR>
+						MSM CH IN+NEO:X M<CR>
+						MSM CH IN+NEO:X G<CR>
+						MSM CH IN+NEURAL:X<CR>
+						MSM CH IN+VIRTUAL:X<CR>
+						MSMPEG2 AAC<CR>
+						MSMPEG4 AAC<CR>
+						MSMPEG-H<CR>
+						MSAAC+DOLBY EX<CR>
+						MSAAC+PL2X C<CR>
+						MSAAC+PL2X M<CR>
+						MSAAC+PL2Z H<CR>
+						MSAAC+DSUR<CR>
+						MSAAC+NEO:X C<CR>
+						MSAAC+NEO:X M<CR>
+						MSAAC+NEO:X G<CR>
+						MSAAC+NEURAL:X<CR>
+						MSAAC+VIRTUAL:X<CR>
+				DTS SURROUND	MSDTS SURROUND<CR>	
+						MSDTS NEO:6 C<CR>
+						MSDTS NEO:6 M<CR>
+						MSDTS NEO:X C<CR>
+						MSDTS NEO:X M<CR>
+						MSDTS NEO:X G<CR>
+						MSNEURAL:X<CR>
+						MSVIRTUAL:X<CR>
+						MSDTS SURROUND<CR>
+						MSIMAX DTS<CR>
+						MSIMAX DTS+NEURAL:X<CR>
+						MSIMAX DTS+VIRTUAL:X<CR>
+						MSDTS ES DSCRT6.1<CR>
+						MSDTS ES MTRX6.1<CR>
+						MSDTS+PL2X C<CR>
+						MSDTS+PL2X M<CR>
+						MSDTS+PL2Z H<CR>
+						MSDTS+DSUR<CR>
+						MSDTS96/24<CR>
+						MSDTS96 ES MTRX<CR>
+						MSDTS+NEO:6<CR>
+						MSDTS+NEO:X C<CR>
+						MSDTS+NEO:X M<CR>
+						MSDTS+NEO:X G<CR>
+						MSDTS+NEURAL:X
+						MSDTS+VIRTUAL:X
+						MSDTS ES MTRX+NEURAL:X<CR>
+						MSDTS ES DSCRT+NEURAL:X<CR>
+						MSDTS ES 8CH DSCRT<CR>
+						MSDTS EXPRESS<CR>
+						MSDTS HD<CR>
+						MSDTS HD MSTR<CR>
+						MSDTS HD+PL2X C<CR>
+						MSDTS HD+PL2X M<CR>
+						MSDTS HD+PL2Z H<CR>
+						MSDTS HD+DSUR<CR>
+						MSDTS HD+NEO:6<CR>
+						MSDTS HD+NEO:X C<CR>
+						MSDTS HD+NEO:X M<CR>
+						MSDTS HD+NEO:X G<CR>
+						MSDTS HD+NEURAL:X<CR>
+						MSDTS HD+VIRTUAL:X<CR>
+						MSDTS:X<CR>
+						MSDTS:X MSTR<CR>
+						MSDTS:X+VIRTUAL:X<CR>
+						MSIMAX DTS:X<CR>
+						MSIMAX DTS:X+VIRTUAL:X<CR>
+						MSMULTI CH IN<CR>
+						MSM CH IN+DOLBY EX<CR>
+						MSM CH IN+PL2X C<CR>
+						MSM CH IN+PL2X M<CR>
+						MSM CH IN+PL2Z H<CR>
+						MSM CH IN+DSUR<CR>
+						MSMULTI CH IN 7.1<CR>
+						MSM CH IN+NEO:X C<CR>
+						MSM CH IN+NEO:X M<CR>
+						MSM CH IN+NEO:X G<CR>
+						MSM CH IN+NEURAL:X<CR>
+						MSM CH IN+VIRTUAL:X<CR>
+						MSMPEG2 AAC<CR>
+						MSMPEG4 AAC<CR>
+						MSMPEG-H<CR>
+						MSAAC+DOLBY EX<CR>
+						MSAAC+PL2X C<CR>
+						MSAAC+PL2X M<CR>
+						MSAAC+PL2Z H<CR>
+						MSAAC+DSUR<CR>
+						MSAAC+NEO:X C<CR>
+						MSAAC+NEO:X M<CR>
+						MSAAC+NEO:X G<CR>
+						MSAAC+NEURAL:X<CR>
+						MSAAC+VIRTUAL:X<CR>
+				AURO3D	MSAURO3D<CR>	<-
+				AURO2DSURR	MSAURO2DSURR<CR>	<-
+				MCH STEREO	MSMCH STEREO<CR>	MSMCH STEREO<CR>
+				WIDE SCREEN	MSWIDE SCREEN<CR>	<-
+				SUPER STADIUM	MSSUPER STADIUM<CR>	<-
+				ROCK ARENA	MSROCK ARENA<CR>	<-
+				JAZZ CLUB	MSJAZZ CLUB<CR>	<-
+				CLASSIC CONCERT	MSCLASSIC CONCERT<CR>	<-
+				MONO MOVIE	MSMONO MOVIE<CR>	<-
+				MATRIX	MSMATRIX<CR>	<-
+				VIDEO GAME	MSVIDEO GAME<CR>	<-
+				VIRTUAL	MSVIRTUAL<CR>	<-
+		Change to Previous surround mode		LEFT	MSLEFT<CR>	MSSTEREO<CR>
+		Change to Next surround mode		RIGHT	MSRIGHT<CR>	MSSTEREO<CR>
+		during "All Zone Stereo" mode		-	-	MSALL ZONE STEREO<CR>
+				-	-	MS7.1IN<CR>
+		Return MS Status		?	MS?<CR>	
+	Aspect 	Set Aspect Ratio to 4:3 mode	VS	ASPNRM	VSASPNRM<CR>	<-
+		Set Aspect Ratio to 16:9 mode		ASPFUL	VSASPFUL<CR>	<-
+		Return VSASPECT Status		ASP ?	VSASP ?<CR>	
+	HDMI Output	Set HDMI MONITOR automatic detection		MONIAUTO	VSMONIAUTO<CR>	<-
+		Set HDMI MONITOR OUT-1		MONI1	VSMONI1<CR>	<-
+		Set HDMI MONITOR OUT-2		MONI2	VSMONI2<CR>	<-
+		Return VSMONI Status		MONI ?	VSMONI ?<CR>	
+	HDMI	Set Resolution to 480p/576p 		SC48P	VSSC48P<CR>	<-
+	Resolution	Set Resolution to 1080i		SC10I	VSSC10I<CR>	<-
+		Set Resolution to 720p		SC72P	VSSC72P<CR>	<-
+		Set Resolution to 1080p		SC10P	VSSC10P<CR>	<-
+		Set Resolution to 1080p:24Hz		SC10P24	VSSC10P24<CR>	<-
+		Set Resolution to 4K(24/60/50)		SC4K	VSSC4K<CR>	<-
+		Set Resolution to 4K(60/50) 		SC4KF	VSSC4KF<CR>	<-
+		Set Resolution to 8K		SC8K	VSSC8K<CR>	<-
+		Set Resolution to AUTO		SCAUTO	VSSCAUTO<CR>	<-
+		Return VSSC Status		SC ?	VSSC ?<CR>	
+		Set Resolution to 480p/576p (HDMI)		SCH48P	VSSCH48P<CR>	<-
+		Set Resolution to 1080i(HDMI)		SCH10I	VSSCH10I<CR>	<-
+		Set Resolution to 720p(HDMI)		SCH72P	VSSCH72P<CR>	<-
+		Set Resolution to 1080p(HDMI)		SCH10P	VSSCH10P<CR>	<-
+		Set Resolution to 1080p:24Hz(HDMI)		SCH10P24	VSSCH10P24<CR>	<-
+		Set Resolution to 4K(24/60/50)(HDMI)		SCH4K	VSSCH4K<CR>	<-
+		Set Resolution to 4K(60/50) (HDMI)		SCH4KF	VSSCH4KF<CR>	<-
+		Set Resolution to 8K		SC8HK	VSSCH8K<CR>	<-
+		Set HDMI Upcaler to Auto		SCHAUTO	VSSCHAUTO<CR>	<-
+		Set HDMI Upcaler to Off		VSSCHOFF<CR>	VSSCHOFF<CR>	<-
+		Return VSSCH Status(HDMI)		SCH ?	VSSCH ?<CR>	
+	Vertical Stretch	Vertical Stretch = ON		VST ON	VSVST ON<CR>	<-
+		Vertical Stretch = OFF		VST OFF	VSVST OFF<CR>	<-
+		Return VSVST Status		VST ?	VSVST ?<CR>	
+	HDMI	Set HDMI AUDIO Output to AMP 		AUDIO AMP	VSAUDIO AMP<CR>	<-
+	Audio Decode	Set HDMI AUDIO Output to TV		AUDIO TV	VSAUDIO TV<CR>	<-
+		Return VSAUDIO Status		AUDIO ?	VSAUDIO ?<CR>	
+	Video Process	Set Video Processing  Mode to AUTO		VPMAUTO	VSVPMAUTO<CR>	<-
+		Set Video Processing  Mode to GAME		VPMGAME	VSVPMGAME<CR>	<-
+		Set Video Processing  Mode to MOVIE		VPMMOVI	VSVPMMOVI<CR>	<-
+		Set Video Processing  Mode to BYPASS		VPMBYP	VSVPMBYP<CR>	<-
+		Return VSVPM Status		VPM ?	VSVPM ?<CR>	
+	Speaker A/B	FRONT SPEAKER direct change	PS	FRONT SPA	PSFRONT SPA<CR>	<-
+				FRONT SPB	PSFRONT SPB<CR>	<-
+				FRONT A+B	PSFRONT A+B<CR>	<-
+		Return PSFRONT Status		FRONT?	PSFRONT?<CR>	
+	Effect Speaker 	Floor		SP:FL	PSSP:FL<CR>	<-
+	selection	Height & Floor		SP:HF	PSSP:HF<CR>	<-
+		Return PSSP: Status		SP: ?	PSSP: ?<CR>	
+	Subwoofer	SW ON/OFF		SWR ON	PSSWR ON<CR>	<-
+		<span style="font-family: ＭＳ ゴシック;font-size: 14px;">※</span><span style="font-family: Arial;font-size: 14px;">DIRECT,STEREO(2ch) mode </span>		SWR OFF	PSSWR OFF<CR>	<-
+		Return PSSWR Status		SWR ? 	PSSWR ?<CR>	
+	TONE	PARAMETER setting		TONE CTRL ON	PSTONE CTRL ON<CR>	<-
+		TONE CONTROL ON/OFF		TONE CTRL OFF	PSTONE CTRL OFF<CR>	<-
+		Return PSTONE CONTROL Status		TONE CTRL ?	PSTONE CTRL ?<CR>	
+	BASS	BASS UP/DOWN , direct change to **dB		BAS UP	PSBAS UP<CR>	PSBAS 50<CR>
+		**:00 to 99 by ASCII , 50=0dB		BAS DOWN	PSBAS DOWN<CR>	PSBAS 50<CR>
+		---AVR can be operated from -6 to +6(44 to 56)		BAS **	PSBAS 50<CR>	<-
+		Return PSBAS Status		BAS ?	PSBAS ?<CR>	
+	TREBLE	TREBLE UP/DOWN , direct change to **dB		TRE UP	PSTRE UP<CR>	PSTRE 50<CR>
+		**:00 to 99 by ASCII , 50=0dB 		TRE DOWN	PSTRE DOWN<CR> 	PSTRE 50<CR>
+		---AVR can be operated from -6 to +6(44 to 56)		TRE **	PSTRE 50<CR>	<-
+		Return PSTRE Status		TRE ?	PSTRE ?<CR>	
+	Loudness 	Loudness Management: ON		PSLOM ON	PSLOM ON<CR>	<-
+	Management	Loudness Management: OFF		PSLOM OFF	PSLOM OFF<CR>	<-
+		Return PSLOM Status		PSLOM ?	PSLOM ?<CR>	
+	Bass Sync	Bass Sync UP/DOWN , direct change to **dB		BSC UP	PSBSC UP<CR>	PSBSC 10<CR>
+		**:00 to 99 by ASCII , 00=0		BSC DOWN	PSBSC DOWN<CR>	PSBSC 10<CR>
+		---AVR can be operated from 0 to 16		BSC **	PSBSC 10<CR>	<-
+		Return PSBSC Status		BSC ?	PSBSC ?<CR>	
+	Dialog Enhancer	Dialogue Enhancer		DEH OFF	PSDEH OFF<CR>	<-
+				DEH LOW	PSDEH LOW<CR>	<-
+				DEH MED	PSDEH MED<CR>	<-
+				DEH HIGH	PSDEH HIGH<CR>	<-
+		Return PSDEH Status		DEH ?	PSDEH ?<CR>	
+	Subwoofer Level			SWL UP	PSSWL UP<CR>	PSSWL 50<CR>
+		---SUBWOOFER(1)<span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span><span style="font-family: Arial;font-size: 14px;">Level</span><span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span><span style="font-family: Arial;font-size: 14px;">Adjust</span>		SWL DOWN	PSSWL DOWN<CR>	PSSWL 50<CR>
+		**:00,38 to 62 by ASCII , 50=0dB		SWL **	PSSWL 50<CR>	<-
+				SWL2 UP	PSSWL2 UP<CR>	PSSWL2 50<CR>
+		---SUBWOOFER(2) Level<span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span><span style="font-family: Arial;font-size: 14px;">Adjust</span>		SWL2 DOWN	PSSWL2 DOWN<CR>	PSSWL2 50<CR>
+		**:00,38 to 62 by ASCII , 50=0dB		SWL2 **	PSSWL2 50<CR>	<-
+				SWL3 UP	PSSWL3 UP<CR>	PSSWL3 50<CR>
+				SWL3 DOWN	PSSWL3 DOWN<CR>	PSSWL3 50<CR>
+				SWL3 **	PSSWL3 50<CR>	<-
+				SWL4 UP	PSSWL4 UP<CR>	PSSWL4 50<CR>
+				SWL4 DOWN	PSSWL4 DOWN<CR>	PSSWL4 50<CR>
+				SWL4 **	PSSWL4 50<CR>	<-
+		Return SWL Status		SWL ?	PSSWL ?<CR>	"PSSWL ?<CR>
+PSSWL ON<CR>
+PSSWL 50<CR>
+PSSWL2 50<CR>
+PSSWL3 50<CR>
+PSSWL4 50<CR>
+<span style=""font-family: MS UI Gothic;font-size: 14px;"">※</span><span style=""font-family: Arial;font-size: 14px;"">""PSSWL2"",  ""PSSWL3"" or ""PSSW4"" command is not output if it is not set.</span>"
+	Center Level			CLV UP	PSCLV UP<CR>	PSCLV 50<CR>
+		---Center Level<span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span><span style="font-family: Arial;font-size: 14px;">Adjust</span>		CLV DOWN	PSCLV DOWN<CR>	PSCLV 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		CLV **	PSCLV 50<CR>	<-
+		Return CLV Status		CLV ?	PSCLV ?<CR>	PSCLV 50<CR>
+	LFE	LFE UP/DOWN , direct change to **dB		LFE UP	PSLFE UP<CR>	PSLFE 10<CR>
+		**:00 to 99 by ASCII , 00=0dB, 10=-10dB		LFE DOWN	PSLFE DOWN<CR>	PSLFE 10<CR>
+		---AVR can be operated from 0 to -10		LFE **	PSLFE 10<CR>	<-
+		Return PSLFE Status		LFE ?	PSLFE ?<CR>	
+	LFE	LFE Level direct change(When 7.1CH IN)		LFL 00	PSLFL 00<CR>	<-
+	in 7.1 CH mode			LFL 05	PSLFL 05<CR>	<-
+				LFL 10	PSLFL 10<CR>	<-
+				LFL 15	PSLFL 15<CR>	<-
+		Return PSLFL Status		LFL ?	PSLFL ?<CR>	
+	PANORAMA	PANORAMA ON/OFF		PAN ON	PSPAN ON<CR>	<-
+				PAN OFF	PSPAN OFF<CR>	<-
+		Request PSPAN Status		PAN ?	PSPAN ?<CR>	
+	DIMENSION	DIMENSION UP/DOWN , direct change to **dB		DIM UP	PSDIM UP<CR>	PSDIM 00<CR>
+		**:00 to 99 by ASCII , 00=0, 		DIM DOWN	PSDIM DOWN<CR>	PSDIM 00<CR>
+		 from 0 to 6		DIM **	PSDIM **<CR>	<-
+		Request Dimension Status		DIM ?	PSDIM ?<CR>	
+	CENTER Width	CENTER WIDTH UP/DOWN , direct change to **dB		CEN UP	PSCEN UP<CR>	PSCEN 07<CR>
+		**:00 to 99 by ASCII , 00=0		CEN DOWN	PSCEN DOWN<CR>	PSCEN 07<CR>
+		 from 0 to 7		CEN **	PSCEN 07<CR>	<-
+		Request Center Width Status		CEN ?	PSCEN ?<CR>	
+	CENTER Image	CENTER IMAGE UP/DOWN , direct change to **dB		CEI UP	PSCEI UP<CR>	PSCEI 10<CR>
+		**:00 to 99 by ASCII , 00=0.0		CEI DOWN	PSCEI DOWN<CR>	PSCEI 10<CR>
+		 from 0.0 to 1.0		CEI **	PSCEI 10<CR>	<-
+		Request Center Image Status		CEI?	PSCEI ?<CR>	
+	CENTER Spread	CENTER SPREAD ON/OFF 		CES ON	PSCES ON<CR>	<-
+				CES OFF	PSCES OFF<CR>	<-
+		Return PSCES Status		CES ?	PSCES ?<CR>	
+	Speaker Virtualizer	Speaker Virtualizer ON/OFF		SPV ON	PSSPV ON<CR>	<-
+				SPV OFF	PSSPV OFF<CR>	<-
+		Return PSSPV Status		SPV ?	PSSPV ?<CR>	
+	Dialog Control	Dialog Control UP/DOWN , direct change to **dB		DIC UP	PSDIC UP<CR>	PSDIC 03<CR>
+		**:00 to 99 by ASCII , 00=0		DIC DOWN	PSDIC DOWN<CR>	PSDIC 03<CR>
+		---AVR can be operated from 0 to 6		DIC **	PSDIC 03<CR>	<-
+		Return PSDIC Status		DIC ?	PSDIC ?<CR>	
+	Neural:X	Neural:X ON/OFF		NEURAL ON	PSNEURAL ON<CR>	<-
+				NEURAL OFF	PSNEURAL OFF<CR>	<-
+		Return PSNEURAL Status		NEURAL ?	PSNEURAL ?<CR>	
+	IMAX	IMAX mode settings for IMAX contents		IMAX AUTO	PSIMAX AUTO<CR>	
+				IMAX ON	PSIMAX ON<CR>	
+				IMAX OFF	PSIMAX OFF<CR>	
+		Return PSIMAX Status		IMAX ?	PSIMAX ?<CR>	
+		IMAX Audio Settings Auto/Manual		IMAXAUD AUTO	PSIMAXAUD AUTO<CR>	
+				IMAXAUD MANUAL	PSIMAXAUD MANUAL<CR>	
+		Return PSIMAXAUD Status		IMAXAUD ?	PSIMAXAUD ?<CR>	
+		"IMAX High Pass Filter Settings, direct change to ***Hz
+*** : 040, 060, 080, 090, 100, 110,  120, 150, 180, 200, 250"		IMAXHPF ***	PSIMAXHPF 080<CR>	<-
+		Return PSIMAXHPF Status		IMAXHPF ?	PSIMAXHPF ?<CR>	
+		"IMAX Low Pass Filter Settings, direct change to ***Hz
+*** : 080, 090, 100, 110,  120, 150, 180, 200, 250"		IMAXLPF ***	PSIMAXLPF 080<CR>	<-
+		Return PSIMAXLPF Status		IMAXLPF ?	PSIMAXLPF ?<CR>	
+		Subwoofer Mode On/Off		IMAXSWM ON	PSIMAXSWM ON<CR>	
+				IMAXSWM OFF	PSIMAXSWM OFF<CR>	
+		Return PSIMAXSWM Status		IMAXSWM ?	PSIMAXSWM ?<CR>	
+		Subwoofer Output LFE+Main/LFE		IMAXSWO L+M	PSIMAXSWO L+M<CR>	
+				IMAXSWO LFE	PSIMAXSWO LFE<CR>	
+		Return PSIMAXSWO Status		IMAXSWO ?	PSIMAXSWO ?<CR>	
+	CINEMA EQ	CINEMA EQ. ON/OFF		CINEMA EQ.ON	PSCINEMA EQ.ON<CR>	<-
+				CINEMA EQ.OFF	PSCINEMA EQ.OFF<CR>	<-
+		Return PSCINEMA EQ.Status		CINEMA EQ. ?	PSCINEMA EQ. ?<CR>	
+	MultEQ	MultEQ/MultEQ XT/MultEQ XT32 mode direct change		MULTEQ:AUDYSSEY	PSMULTEQ:AUDYSSEY<CR>	<-
+		AUDYSSEY= Reference		MULTEQ:BYP.LR	PSMULTEQ:BYP.LR<CR>	<-
+		BYP.LR= L/R Bypass		MULTEQ:FLAT	PSMULTEQ:FLAT<CR>	<-
+				MULTEQ:OFF	PSMULTEQ:OFF<CR>	<-
+		Return PSMULTEQ: Status		MULTEQ ?	PSMULTEQ: ?<CR>	
+	Dynamic EQ	Dynamic EQ = ON		DYNEQ ON	PSDYNEQ ON<CR>	<-
+		Dynamic EQ = OFF		DYNEQ OFF	PSDYNEQ OFF<CR>	<-
+		Return PSDYNEQ Status		DYNEQ ?	PSDYNEQ ?<CR>	
+		Reference Level Offset=0dB		REFLEV 0	PSREFLEV 0<CR>	<-
+		Reference Level Offset=5dB		REFLEV 5	PSREFLEV 5<CR>	<-
+		Reference Level Offset=10dB		REFLEV 10	PSREFLEV 10<CR>	<-
+		Reference Level Offset=15dB		REFLEV 15	PSREFLEV 15<CR>	<-
+		Return PSREFLEV Status		REFREV ?	PSREFLEV ?<CR>	
+	Dynamic Vol.	Dynamic Volume = Heavy		DYNVOL HEV	PSDYNVOL HEV<CR>	<-
+		Dynamic Volume = Medium		DYNVOL MED	PSDYNVOL MED<CR>	<-
+		Dynamic Volume = Light		DYNVOL LIT	PSDYNVOL LIT<CR>	<-
+		Dynamic Volume = OFF		DYNVOL OFF	PSDYNVOL OFF<CR>	<-
+		Return PSDYNVOL Status		DYNVOL ?	PSDYNVOL ?<CR>	
+	Audyssey LFC	Audyssey LFC = ON		LFC ON	PSLFC ON<CR>	<-
+		Audyssey LFC = OFF		LFC OFF	PSLFC OFF<CR>	<-
+		Return Audyssey LFC Status		LFC ?	PSLFC ?<CR>	
+		Containment Amount UP/DOWN , direct change to **		CNTAMT UP	PSCNTAMT UP<CR>	PSCNTAMT 01<CR>
+		**:00 to 99 by ASCII , 00=0, 		CNTAMT DOWN	PSCNTAMT DOWN<CR>	PSCNTAMT 01<CR>
+		---AVR can be operated from 1 to 7 (01 to 07)		CNTAMT **	PSCNTAMT 01<CR>	<-
+		Return Containment Amount Status		CNTAMT ?	PSCNTAMT ?<CR>	
+	Graphic EQ	Graphic EQ = ON		GEQ ON	PSGEQ ON<CR>	<-
+		Graphic EQ = OFF		GEQ OFF	PSGEQ OFF<CR>	<-
+		Return Graphic EQ Status		GEQ ?	PSGEQ ?<CR>	
+	Headphone EQ	Headphone EQ = ON		HEQ ON	PSHEQ ON<CR>	<-
+		Headphone EQ = OFF		HEQ OFF	PSHEQ OFF<CR>	<-
+		Return Headphone EQ Status		HEQ ?	PSHEQ ?<CR>	
+	DRC	DRC direct change		DRC AUTO	PSDRC AUTO<CR>	<-
+				DRC LOW 	PSDRC LOW<CR>	<-
+				DRC MID	PSDRC MID<CR>	<-
+				DRC HI	PSDRC HI<CR>	<-
+				DRC OFF	PSDRC OFF<CR>	<-
+		Return PSDRC Status		DRC ?	PSDRC ?<CR>	
+	EFFECT	EFFECT ON/OFF direct change		EFF ON	PSEFF ON<CR>	"PSEFF ON<CR>
+PSEFF 10<CR>"
+				EFF OFF	PSEFF OFF<CR>	<-
+		EFFECT LEVEL direct change to **dB		EFF UP	PSEFF UP<CR>	PSEFF 10<CR>
+		**:00 to 99 by ASCII , 00=0dB, 10=10dB		EFF DOWN	PSEFF DOWN<CR>	PSEFF 10<CR>
+		---AVR can be operated from 1 to 15		EFF **	PSEFF 10<CR>	<-
+		Return PSEFF Status		EFF ?	PSEFF ?<CR>	"ex1<span style=""font-family: ＭＳ ゴシック;font-size: 14px;"">（</span><span style=""font-family: Arial;font-size: 14px;"">WIDE SCREEN mode)
+PSEFF ON<CR>
+PSEFF 10<CR>
+ex2</span><span style=""font-family: ＭＳ ゴシック;font-size: 14px;"">（</span><span style=""font-family: Arial;font-size: 14px;"">except WIDE SCREEN mode)
+PSEFF 10<CR></span>"
+	DELAY TIME	DELAY UP/DOWN , direct change to ***dB		DEL UP	PSDEL UP<CR>	PSDEL 000<CR>
+		***:000 to 999 by ASCII , 000=0ms, 300=300ms		DEL DOWN	PSDEL DOWN<CR>	PSDEL 000<CR>
+		---AVR can be operated from 0 to 300		DEL ***	PSDEL 000<CR>	<-
+		0-60ms:3ms/Step <span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span><span style="font-family: Arial;font-size: 14px;">Over 60ms:10ms/Step</span>				
+		Return PSDEL Status		DEL ?	PSDEL ?<CR>	
+	ROOM SIZE	ROOM SIZE direct change		RSZ S	PSRSZ S<CR>	<-
+				RSZ MS	PSRSZ MS<CR>	<-
+				RSZ M	PSRSZ M<CR>	<-
+				RSZ ML	PSRSZ ML<CR>	<-
+				RSZ L	PSRSZ L<CR>	<-
+		Return PSRSZ Status		RSZ ?	PSRSZ ?<CR> 	
+	Audio Delay	AUDIO DELAY UP/DOWN , direct change to ***dB		DELAY UP	PSDELAY UP<CR>	PSDELAY 200<CR>
+		***:000 to 999 by ASCII , 000=0ms, 200=200ms		DELAY DOWN	PSDELAY DOWN<CR>	PSDELAY 200<CR>
+		---AVR can be operated from 0 to 500 (FY16)<span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span>		DELAY ***	PSDELAY 200<CR>	<-
+		Return PSDELAY Status		DELAY?	PSDELAY ?<CR> 	
+	AUDIO RESTORER	AUDIO RESTORER direct change		RSTR OFF	PSRSTR OFF<CR>	<-
+		RSTR LOW=MODE3		RSTR LOW	PSRSTR LOW<CR>	<-
+		RSTR MID=MODE2		RSTR MED	PSRSTR MED<CR>	<-
+		RSTR HI=MODE1		RSTR HI	PSRSTR HI<CR>	<-
+		Return PSRSTR Status		RSTR ?	PSRSTR ?<CR>	
+	Auro-Matic Preset	"Auro-Matic Preset direct change,
+Small"		AUROPR SMA	PSAUROPR SMA<CR>	<-
+		Medium		AUROPR MED	PSAUROPR MED<CR>	<-
+		Large		AUROPR LAR	PSAUROPR LAR<CR>	<-
+		Speech		AUROPR SPE	PSAUROPR SPE<CR>	<-
+		Movie		AUROPR MOV	PSAUROPR MOV<CR>	<-
+		Return PSAUROPR Status		AUROPR ?	PSAUROPR ?<CR>	
+	Auro-Matic Strength	Auro-Matic Strength UP/DOWN , direct change to ** 		AUROST UP	PSAUROST UP<CR>	<-
+		**:00 to 99 by ASCII , 01=1, 10=10		AUROST DOWN	PSAUROST DOWN<CR>	<-
+		---AVR can be operated from 0 to 15		AUROST **	PSAUROST **	PSAUROST 10<CR>
+		Return PSAUROST Status		AUROST ?	PSAUROST ?<CR>	
+	AURO-3D Mode	AURO-3D Mode = Direct		AUROMODE DRCT	PSAUROMODE DRCT<CR>	<-
+		AURO-3D Mode = Channel Expansion		AUROMODE EXP	PSAUROMODE EXP<CR>	<-
+		Return PSAUROMODE Status		AUROMODE ?	PSAUROMODE ?<CR>	
+	Dirac Live Filter	Dirac Live Filter Slot1		DIRAC 1	PSDIRAC 1<CR>	<-
+		Dirac Live Filter Slot2		DIRAC 2	PSDIRAC 2<CR>	<-
+		Dirac Live Filter Slot3		DIRAC 3	PSDIRAC 3<CR>	<-
+		Dirac Live Filter Off		DIRAC OFF	PSDIRAC OFF<CR>	<-
+		Return PSDIRAC Status		DIRAC ?	PSDIRAC ?<CR>	
+	Bluetooth Transmitter	Bluetooth Transmitter = ON	BT	TX ON	BTTX ON<CR>	<-
+		Bluetooth Transmitter = OFF		TX OFF	BTTX OFF<CR>	<-
+		Output Mode = Bluetooth + Speakers		TX SP	BTTX SP<CR>	<-
+		Output Mode = Bluetooth Only		TX BT	BTTX BT<CR>	<-
+		Return BTTX Status		TX ?	BTTX ?<CR>	"BTTX ON<CR>
+BTTX SP<CR>"
+		Bluetooth Level UP/DOWN, Direct change to **dB		LEV **	BTLEV 80<CR>	<-
+		**:30 to 90 by ASCII, 		LEV UP	BTLEV UP<CR>	BTLEV 80<CR>
+		30=-50dB(Min),80=0dB(Default),90=+10dB(Max)		LEV DOWN	BTLEV DOWN<CR>	BTLEV 80<CR>
+		Return BTLEV Status		LEV ?	BTLEV ?<CR>	
+	Speaker Preset	Speaker Preset 1	SP	PR 1	SPPR 1<CR>	<-
+		Speaker Preset 2		PR 2	SPPR 2<CR>	<-
+		Return SPPR Status		PR ?	SPPR ?<CR>	
+	Picture Mode	"Picture Mode direct change^
+-Off"	PV	OFF	PVOFF<CR>	<-
+		-Standard		STD	PVSTD<CR>	<-
+		-Movie		MOV	PVMOV<CR>	<-
+		-Vivid		VVD	PVVVD<CR>	<-
+		-Stream		STM	PVSTM<CR>	<-
+		-Custom		CTM	PVCTM<CR>	<-
+		-ISF Day		DAY	PVDAY<CR>	<-
+		-ISF Night		NGT	PVNGT<CR>	<-
+		Return PV Status		?	PV?	
+	Contrast	CONTRAST  UP/DOWN , direct change to **dB		CN UP	PVCN UP<CR>	PVCN 050<CR>
+				CN DOWN	PVCN DOWN<CR>	PVCN 050<CR>
+		"***:000 to 100 by ASCII , 050=0 
+---AVR can be operated from -50 to +50(000 to 100)"		CN ***	PVCN 050<CR>	<-
+		Return PVCN Status		CN ?	PVCN ?<CR>	
+	Brightness	BRIGHTNESS UP/DOWN , direct change to **dB		BR UP	PVBR UP<CR>	PVBR 050<CR>
+				BR DOWN	PVBR DOWN<CR>	PVBR 050<CR>
+		"***:000 to 100 by ASCII , 050=0 
+---AVR can be operated from -50 to +50(000 to 100)"		BR ***	PVBR 050<CR>	<-
+		Return PVBR Status		BR ?	PVBR ?<CR>	
+	Saturation	Saturation  UP/DOWN , direct change to **dB		ST UP	PVST UP<CR>	PVST 050<CR>
+				ST DOWN	PVST DOWN<CR>	PVST 050<CR>
+		"***:000 to 100 by ASCII , 050=0 
+---AVR can be operated from -50 to +50(000 to 100)"		ST ***	PVST 050<CR>	<-
+		Return PVST Status		ST ?	PVST ?<CR>	
+	DNR	DNR direct change		DNR OFF	PVDNR OFF<CR>	<-
+				DNR LOW	PVDNR LOW<CR>	<-
+				DNR MID	PVDNR MID<CR>	<-
+				DNR HI	PVDNR HI<CR>	<-
+		Return PVDNR Status		DNR ?	PVDNR ?<CR>	
+	Enhancer	ENHANCER UP/DOWN, direct change to **dB		ENH UP	PVENH UP<CR>	PVENH 12<CR>
+		 **:00 to 12 by ASCII, 00=0		ENH DOWN	PVENH DOWN<CR>	PVENH 12<CR>
+		---AVR can be operated from  0 to 12		ENH ***	PVENH 12<CR>	<-
+		Return PVENH Status		ENH ?	PVENH ?<CR>	
+	Cursor	“Cursor Up” Control	MN	CUP	MNCUP<CR>	<span style="font-family: ＭＳ ゴシック;font-size: 14px;">※</span><span style="font-family: Arial;font-size: 14px;">command only</span>
+		“Cursor Down” Control		CDN	MNCDN<CR>	<span style="font-family: ＭＳ ゴシック;font-size: 14px;">※</span><span style="font-family: Arial;font-size: 14px;">command only</span>
+		“Cursor Left” Control		CLT	MNCLT<CR>	<span style="font-family: ＭＳ ゴシック;font-size: 14px;">※</span><span style="font-family: Arial;font-size: 14px;">command only</span>
+		“Cursor Right” Control		CRT	MNCRT<CR>	<span style="font-family: ＭＳ ゴシック;font-size: 14px;">※</span><span style="font-family: Arial;font-size: 14px;">command only</span>
+		“Enter” Control		ENT	MNENT<CR>	<span style="font-family: ＭＳ ゴシック;font-size: 14px;">※</span><span style="font-family: Arial;font-size: 14px;">command only</span>
+		“RETURN” Control		RTN	MNRTN<CR>	<span style="font-family: ＭＳ ゴシック;font-size: 14px;">※</span><span style="font-family: Arial;font-size: 14px;">command only</span>
+	Menu	“Setup Menu ON” Control		MEN ON	MNMEN ON<CR>	<-
+		“Setup Menu OFF” Control		MEN OFF	MNMEN OFF<CR>	<-
+		Return MNMEN(Menu) status		MEN?	MNMEN?<CR>	
+		“OPTION” Control		OPT	MNOPT<CR>	<span style="font-family: ＭＳ ゴシック;font-size: 14px;">※</span><span style="font-family: Arial;font-size: 14px;">command only</span>
+		“INFO" Control		INF	MNINF<CR>	<span style="font-family: ＭＳ ゴシック;font-size: 14px;">※</span><span style="font-family: Arial;font-size: 14px;">command only</span>
+		“Channel Level Adjust" menu on/off Control		CHL	MNCHL<CR>	<span style="font-family: ＭＳ ゴシック;font-size: 14px;">※</span><span style="font-family: Arial;font-size: 14px;">command only</span>
+	All Zone Stereo	"All Zone Stereo" direct Control		ZST ON	MNZST ON<CR>	<-
+		"All Zone Stereo" direct Control		ZST OFF	MNZST OFF<CR>	<-
+		Return MNZST status		ZST?<CR>	MNZST?<CR>	
+						MNZST ON<CR>
+						MNZST OFF<CR>
+	Control Lock	REMOTE CONTROL LOCK ON/OFF	SY	REMOTE LOCK ON	SYREMOTE LOCK ON<CR>	<-
+				REMOTE LOCK OFF	SYREMOTE LOCK OFF<CR>	<-
+		PANEL BUTTON(Except MASTER VOL.)CONTROL LOCK ON		PANEL LOCK ON	SYPANEL LOCK ON<CR>	<-
+		PANEL BUTTON & MASTER VOL. CONTROL LOCK ON 		PANEL+V LOCK ON	SYPANEL+V LOCK ON<CR>	<-
+		PANEL BUTTON & MASTER VOL. CONTROL LOCK OFF		PANEL LOCK OFF	SYPANEL LOCK OFF<CR>	<-
+	System Reset	System Reset		RST	SYRST<CR>	
+	Network Restart	Network Restart	NS	RBT	NSRBT<CR>	
+	Trigger	Trigger 1 ON/OFF Control	TR	1 ON	TR1 ON<CR>	<-
+				1 OFF	TR1 OFF<CR>	<-
+		Trigger 2 ON/OFF Control		2 ON	TR2 ON<CR>	<-
+				2 OFF	TR2 OFF<CR>	<-
+		Trigger 3 ON/OFF Control		3 ON	TR3 ON<CR>	<-
+				3 OFF	TR3 OFF<CR>	<-
+		Return TR Status		?	TR?<CR>	"TR1 ON<CR>
+TR2 ON<CR>
+TR3 ON<CR>"
+	Upgrade ID	ID Number for UPGRADE is displayed on FL Display	UG	IDN	UGIDN<CR>	
+		************:12-digit ID Number				UGIDN ************<CR>
+						UGIDN NG<CR>
+	Dimmer	Dimmer = Bright	DIM	BRI	DIM BRI<CR>	<-
+		Dimmer = Dim		DIM	DIM DIM<CR>	<-
+		Dimmer = Dark		DAR	DIM DAR<CR>	<-
+		Dimmer = Off		OFF	DIM OFF<CR>	<-
+		Dimmer setting select(Toggle) Bright<span style="font-family: ＭＳ ゴシック;font-size: 14px;">→</span><span style="font-family: Arial;font-size: 14px;">Dim</span><span style="font-family: ＭＳ ゴシック;font-size: 14px;">→</span><span style="font-family: Arial;font-size: 14px;">Dark</span><span style="font-family: ＭＳ ゴシック;font-size: 14px;">→</span><span style="font-family: Arial;font-size: 14px;">Off</span>		SEL	DIM SEL<CR>	<-
+		Return DIM Status		?	DIM ?<CR>	<-
+Tuner Control	Seek +/-	FM/AM Frequency UP/DOWN 	TF	ANUP	TFANUP<CR>	TFAN105000<CR>
+FM/AM/DAB		DAB Station Up/Down		ANDOWN	TFANDOWN<CR>	TFAN105000<CR>
+	Frequency	--- ****.** kHz at AM band (>050000 is AM.)		AN******	TFAN105000<CR>	<-
+	Direct	"    ****.** MHz at FM band (<050000 is FM.)
+(DAB does not support)"		(6 digits)	 (1050.00kHz at AM)	
+		Return TF Status		AN?	TFAN?<CR>	
+	RDS Name	Return RDS Station Name		ANNAME?	TFANNAME?<CR>	"TFANNAME123456878<CR>
+(Station Name”12345678”)
+If station name is NULL:
+TFANNAME________<CR>(""_""is space)"
+	Preset	TUNER PRESET CH UP/DOWN , direct change to No.**	TP	ANUP	TPANUP<CR>	TPAN01<CR>
+				ANDOWN	TPANDOWN<CR>	TPAN01<CR>
+		**<span style="font-family: ＭＳ ゴシック;font-size: 14px;">：</span><span style="font-family: Arial;font-size: 14px;">01-56</span><span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span><span style="font-family: Arial;font-size: 14px;"> 01=CH01,56=CH56</span>		AN**(PRESET No.)	TPAN01<CR>	<-
+					 (PRESET No.”01”)	
+		Return TP Status		AN?	TPAN?<CR>	
+						TPANOFF<CR>
+		TUNER PRESET MEMORY		ANMEM	TPANMEM<CR>	"TPANMEM<CR>
+<span style=""font-family: ＭＳ ゴシック;font-size: 14px;"">↓
+</span><span style=""font-family: Arial;font-size: 14px;"">TPANUP<CR>
+ or TPANDOWN<CR>
+ or TPAN**<CR>
+</span><span style=""font-family: ＭＳ ゴシック;font-size: 14px;"">↓
+</span><span style=""font-family: Arial;font-size: 14px;"">TPANMEM<CR></span>"
+		TUNER PRESET MEMORY		ANMEM**(PRESET No.)	TPANMEM01<CR>	<-
+		**<span style="font-family: ＭＳ ゴシック;font-size: 14px;">：</span><span style="font-family: Arial;font-size: 14px;">01-56</span><span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span><span style="font-family: Arial;font-size: 14px;"> 01=CH01,56=CH56</span>				
+	Band	TUNER BAND , MODE Select	TM			
+		---Band set to AM		ANAM	TMANAM<CR>	<-
+		---Band set to FM		ANFM	TMANFM<CR>	<-
+		---Band set to DAB		ANDAB	TMANDAB<CR>	<-
+	MODE	---Tuning mode set to AUTO mode		ANAUTO	TMANAUTO<CR>	<-
+		---Tuning mode set to MANUAL mode                                                                                                                                                                                                        (DAB does not support)		ANMANUAL	TMANMANUAL<CR>	<-
+		Return TM Status		AN?	TMAN?<CR>	
+	DAB DRC	Dynamic Range Control  = 1	DA	DRC ONE	DADRC ONE<CR>	
+		Dynamic Range Control  = 1/2		DRC HLF	DADRC HLF<CR>	
+		Dynamic Range Control  = Off		DRC OFF	DADRC OFF<CR>	
+		Return DADRC Status		DRC ?	DADRC ?<CR>	
+	DAB Station Order	ALPHANUMERIC - In alphabetical order		ODR ALP	DAODR ALP<CR>	
+		MULTIPLEX - In order of frequency 		ODR MLT	DAODR MLT<CR>	
+		Return DAODR Status		ODR ?	DAODR ?<CR>	
+	DAB Status	Return DAB status		?	DA ?<CR>	"DASTN Long Station Name <CR>
+DAPTY Program Type<CR>
+DAENL Ensemble Label<CR>
+DAFRQ Frequency<CR>
+DAQUA Quality<CR>
+DAINF Audio InformationCR>"
+ZONE2	Power	ZONE2 ON/OFF change		ON	Z2ON<CR>	<-
+				OFF	Z2OFF<CR>	<-
+		Return Z2 Status		?	Z2?<CR>	
+	Input	ZONE2 mode cancel <span style="font-family: ＭＳ ゴシック;font-size: 14px;">（</span><span style="font-family: Arial;font-size: 14px;">ZONE2 source is same as MAIN ZONE)</span>	Z2	SOURCE	Z2SOURCE<CR>	<-
+		ZONE2 mode set , and select source		PHONO	Z2PHONO<CR>	<-
+				CD	Z2CD<CR>	<-
+				DVD	Z2DVD<CR>	<-
+				BD	Z2BD<CR>	<-
+				TV	Z2TV<CR>	<-
+		CBL/SAT		SAT/CBL	Z2SAT/CBL<CR>	<-
+		MEDIA  PLAYER		MPLAY	Z2MPLAY<CR>	<-
+				GAME	Z2GAME<CR>	Z2GAME1<CR>
+				GAME1	Z2GAME1<CR>	
+				GAME2	Z2GAME2<CR>	
+				TUNER	Z2TUNER<CR>	<-
+				8K	Z28K<CR>	<-
+		AUX		AUX1	Z2AUX1<CR>	<-
+				AUX2	Z2AUX2<CR>	<-
+		(when Additional Source is set to On)		AUX3	Z2AUX3<CR>	<-
+		(when Additional Source is set to On)		AUX4	Z2AUX4<CR>	<-
+		(when Additional Source is set to On)		AUX5	Z2AUX5<CR>	<-
+		(when Additional Source is set to On)		AUX6	Z2AUX6<CR>	<-
+		(when Additional Source is set to On)		AUX7	Z2AUX7<CR>	<-
+		 HEOS Music is selected		NET	Z2NET<CR>	<-
+		---Bluetooth		BT	Z2BT<CR>	<-
+	Volume	ZONE2 VOLUME UP/DOWN , direct change to **dB		UP	Z2UP<CR>	Z280<CR>
+				DOWN	Z2DOWN<CR>	Z280<CR>
+		**:00 to 98 by ASCII , 80=0dB, 00=---(MIN)		**	Z280<CR>	<-
+		Refer to Volume_CMD sheet				
+	Mute	ZONE2 OUTPUT MUTE ON/OFF change	Z2MU	ON	Z2MUON<CR>	<-
+				OFF	Z2MUOFF<CR>	<-
+		Return Z2MU Status		?	Z2MU?<CR>	
+	Quick Select	Z2 QUICK SELECT 1-5 MODE SELECT	Z2	QUICK1	Z2QUICK1<CR>	<-
+				QUICK2	Z2QUICK2<CR>	<-
+				QUICK3	Z2QUICK3<CR>	<-
+				QUICK4	Z2QUICK4<CR>	<-
+				QUICK5	Z2QUICK5<CR>	<-
+				-	-	Z2QUICK0<CR>
+		Z2 QUICK SELECT 1-5 MODE MEMORY		QUICK1 MEMORY<span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span>	Z2QUICK1 MEMORY<CR>	<-
+				QUICK2 MEMORY	Z2QUICK2 MEMORY<CR>	<-
+				QUICK3 MEMORY	Z2QUICK3 MEMORY<CR>	<-
+				QUCIK4 MEMORY	Z2QUICK4 MEMORY<CR>	<-
+				QUICK5 MEMORY	Z2QUICK5 MEMORY<CR>	<-
+		Return Z2QUICK Status		QUICK ?	Z2QUICK ?<CR>	
+	Auto Standby	ZONE2 Auto Standby setting	Z2STBY	2H	Z2STBY2H<CR>	<-
+				4H	Z2STBY4H<CR>	<-
+				8H	Z2STBY8H<CR>	<-
+				OFF	Z2STBYOFF<CR>	<-
+		Return Z2STBY Status		?	Z2STBY?<CR>	
+	Stereo/Mono	ZONE2 Channel setting	Z2CS	ST	Z2CSST<CR>	<-
+				MONO	Z2CSMONO<CR>	<-
+		Return Z2CS Status		?	Z2CS?<CR>	
+	Front L Level	ZONE2 CHANNEL VOLUME UP/DOWN , direct change to **dB	Z2CV	FL UP	Z2CVFL UP<CR>	Z2CVFL 50<CR>
+		---FRONT Lch		FL DOWN	Z2CVFL DOWN<CR>	Z2CVFL 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		FL **	Z2CVFL 50<CR>	<-
+	Front R Level	ZONE2 CHANNEL VOLUME UP/DOWN , direct change to **dB		FR UP	Z2CVFR UP<CR>	Z2CVFR 50<CR>
+		---FRONT Rch		FR DOWN	Z2CVFR DOWN<CR>	Z2CVFR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		FR **	Z2CVFR 50<CR>	<-
+		Return Z2CV Status		?	Z2CV?<CR>	
+	High Pass Filter	ZONE2 HPF ON/OFF	Z2HPF	ON	Z2HPFON<CR>	<-
+				OFF	Z2HPFOFF<CR>	<-
+		Return Z2HPF Status		?	Z2HPF?<CR>	
+	Bass	ZONE2 BASS UP/DOWN , direct change to **dB	Z2PS	BAS UP	Z2PSBAS UP<CR>	Z2PSBAS 50<CR>
+		**:00 to 99 by ASCII , 00=0dB<span style="font-weight: bold;font-family: ＭＳ ゴシック;font-size: 14px;">　</span><span style="font-weight: bold;font-family: Arial;font-size: 14px;">from -10 to +10(40 to 60)</span>		BAS DOWN	Z2PSBAS DOWN<CR>	Z2PSBAS 50<CR>
+				BAS **	Z2PSBAS 50<CR>	<-
+		Return Z2PSBAS Status		BAS ?	Z2PSBAS ?<CR>	
+	Treble	ZONE2 TREBLE UP/DOWN , direct change to **dB		TRE UP	Z2PSTRE UP<CR>	Z2PSTRE 50<CR>
+		**:00 to 99 by ASCII , 00=0dB<span style="font-weight: bold;font-family: ＭＳ ゴシック;font-size: 14px;">　</span><span style="font-weight: bold;font-family: Arial;font-size: 14px;">from -10 to +10(40 to 60)</span>		TRE DOWN	Z2PSTRE DOWN<CR> 	Z2PSTRE 50<CR>
+				TRE **	Z2PSTRE 50<CR>	<-
+		Return Z2PSTRE Status		TRE ?	Z2PSTRE ?<CR>	
+	Sleep	ZONE2 SLEEP<span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span><span style="font-family: Arial;font-size: 14px;">TIMER setting</span>	Z2SLP	OFF	Z2SLPOFF<CR>	<-
+		***:001 to 120 by ASCII , 010=10min		***	Z2SLP120<CR>	<-
+		Return SLP Status		?	Z2SLP?<CR>	
+	HDMI Audio	ZONE2HDMI Out=Through	Z2HDA	THR	Z2HDA THR<CR>	<-
+		ZONE2HDMI Out=PCM		PCM	Z2HDA PCM<CR>	<-
+		Return Z2HPA Status		?	Z2HDA?<CR>	
+ZONE3	Power	ZONE3 ON/OFF change 	Z3	ON	Z3ON<CR>	<-
+				OFF	Z3OFF<CR>	<-
+		Return Z3 Status		?	Z3?<CR>	
+	Input	ZONE3 mode cancel <span style="font-family: ＭＳ ゴシック;font-size: 14px;">（</span><span style="font-family: Arial;font-size: 14px;">ZONE3 source is same as MAIN ZONE)</span>		SOURCE	Z3SOURCE<CR>	<-
+		ZONE3 mode set , and select source		PHONO	Z3PHONO<CR>	<-
+				CD	Z3CD<CR>	<-
+				DVD	Z3DVD<CR>	<-
+				BD	Z3BD<CR>	<-
+				TV	Z3TV<CR>	<-
+		CBL/SAT		SAT/CBL	Z3SAT/CBL<CR>	<-
+		MEDIA  PLAYER		MPLAY	Z3MPLAY<CR>	<-
+				GAME	Z3GAME<CR>	Z3GAME1<CR>
+				GAME1	Z3GAME1<CR>	<-
+				GAME2	Z3GAME2<CR>	<-
+				TUNER	Z3TUNER<CR>	<-
+				8K	Z38K<CR>	<-
+		AUX		AUX1	Z3AUX1<CR>	<-
+				AUX2	Z3AUX2<CR>	<-
+		(when Additional Source is set to On)		AUX3	Z3AUX3<CR>	<-
+		(when Additional Source is set to On)		AUX4	Z3AUX4<CR>	<-
+		(when Additional Source is set to On)		AUX5	Z3AUX5<CR>	<-
+		(when Additional Source is set to On)		AUX6	Z3AUX6<CR>	<-
+		(when Additional Source is set to On)		AUX7	Z3AUX7<CR>	<-
+		*2017 AVR : HEOS Music is selected		NET	Z3NET<CR>	<-
+		---Bluetooth		BT	Z3BT<CR>	<-
+	Volume	ZONE3 VOLUME UP/DOWN , direct change to **dB		UP	Z3UP<CR>	Z380<CR>
+				DOWN	Z3DOWN<CR>	Z380<CR>
+		**:00 to 98 by ASCII , 80=0dB, 00=---(MIN)		**	Z380<CR>	<-
+		Refer to Volume_CMD sheet				
+	Mute	ZONE3 OUTPUT MUTE ON/OFF change	Z3MU	ON	Z3MUON<CR>	<-
+				OFF	Z3MUOFF<CR>	<-
+		Return Z3MU Status		?	Z3MU?<CR>	
+	Quick Select	Z3 QUICK SELECT 1-5 MODE SELECT	Z3	QUICK1	Z3QUICK1<CR>	<-
+				QUICK2	Z3QUICK2<CR>	<-
+				QUICK3	Z3QUICK3<CR>	<-
+				QUICK4	Z3QUICK4<CR>	<-
+				QUICK5	Z3QUICK5<CR>	<-
+				-	-	Z3QUICK0<CR>
+		Z3 QUICK SELECT 1-5 MODE MEMORY		QUICK1 MEMORY<span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span>	Z3QUICK1 MEMORY<CR>	<-
+				QUICK2 MEMORY	Z3QUICK2 MEMORY<CR>	<-
+				QUICK3 MEMORY	Z3QUICK3 MEMORY<CR>	<-
+				QUCIK4 MEMORY	Z3QUICK4 MEMORY<CR>	<-
+				QUICK5 MEMORY	Z3QUICK5 MEMORY<CR>	<-
+		Return MSQUICK Status		QUICK ?	Z3QUICK ?<CR>	
+	Auto Standby	ZONE3 Auto Standby setting	Z3STBY	2H	Z3STBY2H<CR>	<-
+				4H	Z3STBY4H<CR>	<-
+				8H	Z3STBY8H<CR>	<-
+				OFF	Z3STBYOFF<CR>	<-
+		Return Z3STBY Status		?	Z3STBY?<CR>	
+	Stereo/Mono	ZONE3 Channel setting	Z3CS	ST	Z3CSST<CR>	<-
+				MONO	Z3CSMONO<CR>	<-
+		Return Z3CS Status		?	Z3CS?<CR>	
+	Front L Level	ZONE3 CHANNEL VOLUME UP/DOWN , direct change to **dB	Z3CV	FL UP	Z3CVFL UP<CR>	Z3CVFL 50<CR>
+		---FRONT Lch		FL DOWN	Z3CVFL DOWN<CR>	Z3CVFL 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		FL **	Z3CVFL 50<CR>	<-
+	Front R Level	ZONE3 CHANNEL VOLUME UP/DOWN , direct change to **dB		FR UP	Z3CVFR UP<CR>	Z3CVFR 50<CR>
+		---FRONT Rch		FR DOWN	Z3CVFR DOWN<CR>	Z3CVFR 50<CR>
+		**:38 to 62 by ASCII , 50=0dB		FR **	Z3CVFR 50<CR>	<-
+		Return Z3CV Status		?	Z3CV?<CR>	Z3CVFR 50<CR>
+	High Pass Filter	ZONE3 HPF ON/OFF	Z3HPF	ON	Z3HPFON<CR>	<-
+				OFF	Z3HPFOFF<CR>	<-
+		Return Z3HPF Status		?	Z3HPF?<CR>	
+	Bass	ZONE3 BASS UP/DOWN , direct change to **dB	Z3PS	BAS UP	Z3PSBAS UP<CR>	Z3PSBAS 50<CR>
+		**:00 to 99 by ASCII , 00=0dB<span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span><span style="font-family: Arial;font-size: 14px;">from -10 to +10(40 to 60)</span>		BAS DOWN	Z3PSBAS DOWN<CR>	Z3PSBAS 50<CR>
+				BAS **	Z3PSBAS 50<CR>	<-
+		Return Z3PSBAS Status		BAS ?	Z3PSBAS ?<CR>	
+	Treble	ZONE3 TREBLE UP/DOWN , direct change to **dB		TRE UP	Z3PSTRE UP<CR>	Z3PSTRE 50<CR>
+		**:00 to 99 by ASCII , 00=0dB<span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span><span style="font-family: Arial;font-size: 14px;">from -10 to +10(40 to 60)</span>		TRE DOWN	Z3PSTRE DOWN<CR> 	Z3PSTRE 50<CR>
+				TRE **	Z3PSTRE 50<CR>	<-
+		Return Z3PSTRE Status		TRE ?	Z3PSTRE ?<CR>	
+	Sleep	ZONE3 SLEEP<span style="font-family: ＭＳ ゴシック;font-size: 14px;">　</span><span style="font-family: Arial;font-size: 14px;">TIMER setting</span>	Z3SLP	OFF	Z3SLPOFF<CR>	<-
+		***:001 to 120 by ASCII , 010=10min		***	Z3SLP120<CR>	<-
+		Return SLP Status		?	Z3SLP?<CR>	
+		Notes: Specifications subject to change without prior notice.				
+	X	#NAME?				
+	---	#NAME?				
+	@1: Europe & China Only					
+	@2 : Excluding Europe/Australia					
+	@3 : North America model only					
+	@4: Europe/Australia/Japan/China model Only					
+	@5: North America & Europe model Only					
+	@6: Europe/Australia model Only					
+	@7: Japan model Only					
+	@8 : This command is available for DAB model only					
+	@9 : Requires to be set "Amp assign = Front B"					
+	@10: Requires to be set "Amp assign = Zone2"					
+	@11: Requires to be set "Amp assign = Zone2" for Europe,Japan, China models					
+	@12 : This command is available for AVR only					
+						
+Revision						
+CY2023 V01	Added AVR-X1800H/AVR-X1800 DAB/AVR-S770H/AVR-S670H/AVC-S670H					
+CY2023 V02	Added DRA-900H					
+CY2023 V03	Added AVR-X6800H/AVC-X6800H					
